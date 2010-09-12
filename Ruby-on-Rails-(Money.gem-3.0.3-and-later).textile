@@ -1,8 +1,6 @@
 Use the @#composed_of@ helper to let Active Record deal with embedding the money object in your models. The following example requires a @cents@ and a @currency@ field.
 
-bc(ruby).. class ProductUnit < ActiveRecord::Base
-  composed_of :price,
-    :class_name => "Money",
-    :mapping => [%w(cents cents), %w(currency currency_as_string)],
-    :constructor => Proc.new { |cents, currency| Money.new(cents || 0, currency || Money.default_currency) }
-end
+bc(ruby).. composed_of :price,
+  :class_name => "Money",
+  :mapping => [%w(cents cents), %w(currency currency_as_string)],
+  :constructor => Proc.new { |cents, currency| Money.new(cents || 0, currency || Money.default_currency) }

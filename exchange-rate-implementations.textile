@@ -1,0 +1,3 @@
+The following is a list of Money.gem compatible exchange rate implementations.
+
+* "eu_central_bank.gem":http://github.com/liangzan/eu_central_bank -- http://github.com/liangzan/eu_central_bank

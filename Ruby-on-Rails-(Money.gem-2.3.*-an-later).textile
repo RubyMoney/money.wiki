@@ -1,4 +1,4 @@
-Use the @#compose_of@ helper to let Active Record deal with embedding the money object in your models. The following example requires a @cents@ and a @currency@ field.
+Use the @#composed_of@ helper to let Active Record deal with embedding the money object in your models. The following example requires a @cents@ and a @currency@ field.
 
 bc(ruby).. class ProductUnit < ActiveRecord::Base
   belongs_to :product

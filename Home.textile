@@ -7,4 +7,4 @@ This library aids one in handling money and different currencies. Features:
 Resources:
 * Website: "http://money.rubyforge.org":http://money.rubyforge.org
 * RDoc API: "http://money.rubyforge.org":http://money.rubyforge.org
-* Git repository: "http://github.com/FooBarWidget/money/tree/master":http://github.com/FooBarWidget/money/tree/master
+* Git repository: "http://github.com/RubyMoney/money":http://github.com/FooBarWidget/money

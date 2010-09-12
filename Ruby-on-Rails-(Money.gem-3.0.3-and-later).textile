@@ -8,12 +8,5 @@ bc(ruby).. class ProductUnit < ActiveRecord::Base
   :constructor => Proc.new { |cents, currency| Money.new(cents || 0, currency || Money.default_currency) }
 
   private
-    validate :cents_not_zero
-
-    def cents_not_zero
-      errors.add("cents", "cannot be zero or less") unless cents > 0
-    end
-
-    validates_presence_of :sku, :currency
-    validates_uniqueness_of :sku
+    validates_presence_of :currency
 end

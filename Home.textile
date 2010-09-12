@@ -1,1 +1,11 @@
-Welcome to the money wiki!
+hn.Introduction
+This library aids one in handling money and different currencies. Features:
+*Provides a Money class which encapsulates all information about an certain amount of money, such as its value and its currency.
+*Represents monetary values as integers, in cents. This avoids floating point rounding errors.
+*Provides APIs for exchanging money from one currency to another.
+*Has the ability to parse a money string into a Money object.
+
+p.Resources:
+*Website: money.rubyforge.org
+*RDoc API: money.rubyforge.org
+*Git repository: github.com/FooBarWidget/money/tree/master

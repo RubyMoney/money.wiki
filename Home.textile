@@ -5,6 +5,6 @@ This library aids one in handling money and different currencies. Features:
 * Has the ability to parse a money string into a Money object.
 
 Resources:
-* Website: "":http://money.rubyforge.org
-* RDoc API: "":http://money.rubyforge.org
-* Git repository: "":http://github.com/FooBarWidget/money/tree/master
+* Website: "http://money.rubyforge.org":http://money.rubyforge.org
+* RDoc API: "http://money.rubyforge.org":http://money.rubyforge.org
+* Git repository: "http://github.com/FooBarWidget/money/tree/master":http://github.com/FooBarWidget/money/tree/master

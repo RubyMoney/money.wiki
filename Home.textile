@@ -8,3 +8,11 @@ Resources:
 * Website: "http://money.rubyforge.org":http://money.rubyforge.org
 * RDoc API: "http://money.rubyforge.org":http://money.rubyforge.org
 * Git repository: "http://github.com/RubyMoney/money":http://github.com/RubyMoney/money
+
+Rails Tutorials:
+* [[Ruby on Rails (Money.gem 2.2.* and earlier)]]
+* [[Ruby on Rails (Money.gem 2.3.* an later)]]
+* [[Ruby on Rails (Money.gem 3.0.3 and later)]]
+
+Extensions:
+* [[exchange rate implementations]]

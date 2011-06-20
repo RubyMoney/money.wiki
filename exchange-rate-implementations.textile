@@ -2,3 +2,4 @@ The following is a list of Money.gem compatible currency exchange rate implement
 
 * "eu_central_bank.gem":http://github.com/RubyMoney/eu_central_bank -- http://github.com/RubyMoney/eu_central_bank
 * "google_currency.gem":http://github.com/RubyMoney/google_currency -- http://github.com/RubyMoney/google_currency
+* "nordea.gem":https://github.com/k33l0r/nordea -- https://github.com/k33l0r/nordea

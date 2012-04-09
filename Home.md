@@ -16,5 +16,5 @@ This library aids one in handling money and different currencies.
 # Rails Tutorials
 
 - [[Ruby on Rails (Money.gem 2.2.* and earlier)]]
-- [[Ruby on Rails (Money.gem 2.3.* an later)]]
+- [[Ruby on Rails (Money.gem 2.3.* and later)]]
 - [[Ruby on Rails (Money.gem 3.0.3 and later)]]

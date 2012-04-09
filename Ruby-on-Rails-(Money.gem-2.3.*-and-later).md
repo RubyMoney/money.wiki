@@ -1,15 +1,18 @@
-Use the @#composed_of@ helper to let Active Record deal with embedding the money object in your models. The following example requires a @cents@ and a @currency@ field.
+Use the `#composed_of` helper to let Active Record deal with embedding the money object in your models. The following example requires a `cents` and a `currency` field.
 
-bc(ruby).. composed_of :price,
+```ruby
+composed_of :price,
   :class_name => "Money",
   :mapping => [%w(cents cents), %w(currency currency_as_string)],
   :constructor => Proc.new { |cents, currency| Money.new(cents || 0, currency || Money.default_currency) }
+```
 
-p. Also, because the @currency@ attribute is not a simple @String@ but a @Money::Currency@ object, you need a small tweak to make it work.
+Also, because the `currency` attribute is not a simple `String` but a `Money::Currency` object, you need a small tweak to make it work.
 
-p. Extend/hack the @Money@ class with two additional methods:
+Extend/hack the `Money` class with two additional methods:
 
-bc(ruby).. # You can put this file in the config/initializers/ folder
+```ruby
+# You can put this file in the config/initializers/ folder
 class Money
   def currency_as_string
     currency.to_s
@@ -21,3 +24,4 @@ class Money
     # currency = Currency.wrap(value)
   end
 end
+```

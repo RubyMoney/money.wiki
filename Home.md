@@ -19,4 +19,4 @@ Rails Tutorials:
 
 Extensions:
 
-- [[exchange rate implementations]]
+- [[Exchange Rate Implementations]]

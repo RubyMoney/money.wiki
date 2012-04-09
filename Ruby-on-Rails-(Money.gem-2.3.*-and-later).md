@@ -20,7 +20,7 @@ class Money
 
   def currency_as_string=(value)
     # WARNING: this method might cause data inconsistency.
-    # See http://github.com/RubyMoney/money/issues/4#issue/4/comment/224930
+    # See https://github.com/RubyMoney/money/issues/4#issuecomment-224883
     # currency = Currency.wrap(value)
   end
 end

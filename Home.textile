@@ -5,9 +5,9 @@ This library aids one in handling money and different currencies. Features:
 * Has the ability to parse a money string into a Money object.
 
 Resources:
-* Website: "http://money.rubyforge.org":http://money.rubyforge.org
-* RDoc API: "http://money.rubyforge.org":http://money.rubyforge.org
-* Git repository: "http://github.com/RubyMoney/money":http://github.com/RubyMoney/money
+* Website: http://rubymoney.github.com/money
+* RDoc API: http://rubydoc.info/gems/money/file/README.md
+* Git repository: http://github.com/RubyMoney/money
 
 Rails Tutorials:
 * [[Ruby on Rails (Money.gem 2.2.* and earlier)]]

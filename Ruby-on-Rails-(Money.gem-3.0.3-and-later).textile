@@ -17,4 +17,4 @@ With the example above, your migration should include the following lines:
   t.integer  :price_in_cents, :default => 0, :null => false
   t.string   :currency,                      :null => false
   ...
-```ruby
+```

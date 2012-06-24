@@ -2,7 +2,7 @@ Define accessor methods to let Active Record deal with embedding the money objec
 
 ```ruby
 def price
-  Money.new price_cents || 0, price_currency || Money.default_currency
+  Money.new price_cents, price_currency
 end
 
 def price=(value)

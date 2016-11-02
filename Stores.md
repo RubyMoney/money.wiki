@@ -1,0 +1,1 @@
+- https://github.com/DarthSim/money-distributed - Redis and Memory stores
